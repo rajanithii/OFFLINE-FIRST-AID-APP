@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "languages": ["en-IN", "ta-IN", "hi-IN"],
+  "general_alerts": {
+    "en-IN": {
+      "ambulance_prompt": "If this is life-threatening, call 108 immediately.",
+      "stay_calm": "Stay calm. You can do this. Follow each step carefully.",
+      "help_arriving": "Help is on the way. Keep following the steps.",
+      "step_complete": "Step complete. Move to the next step.",
+      "timer_complete": "Timer complete. You may proceed.",
+      "emergency_activated": "Emergency mode activated. Describe what happened or select the emergency type."
+    },
+    "ta-IN": {
+      "ambulance_prompt": "இது உயிருக்கு ஆபத்தான நிலை என்றால், உடனே 108 ஐ அழையுங்கள்.",
+      "stay_calm": "அமைதியாக இருங்கள். நீங்கள் இதை செய்யலாம். ஒவ்வொரு படியையும் கவனமாக பின்பற்றுங்கள்.",
+      "help_arriving": "உதவி வருகிறது. படிகளை தொடர்ந்து பின்பற்றுங்கள்.",
+      "step_complete": "படி முடிந்தது. அடுத்த படிக்கு செல்லுங்கள்.",
+      "timer_complete": "நேரம் முடிந்தது. தொடரலாம்.",
+      "emergency_activated": "அவசரகால பயன்முறை செயல்படுத்தப்பட்டது. என்ன நடந்தது என்று சொல்லுங்கள்."
+    },
+    "hi-IN": {
+      "ambulance_prompt": "अगर यह जानलेवा स्थिति है, तो तुरंत 108 पर कॉल करें।",
+      "stay_calm": "शांत रहें। आप यह कर सकते हैं। हर कदम को ध्यान से पालन करें।",
+      "help_arriving": "मदद आ रही है। कदमों का पालन जारी रखें।",
+      "step_complete": "कदम पूरा हुआ। अगले कदम पर जाएं।",
+      "timer_complete": "टाइमर पूरा हुआ। आगे बढ़ सकते हैं।",
+      "emergency_activated": "आपातकाल मोड सक्रिय किया गया। क्या हुआ बताएं।"
+    }
+  },
+  "voice_triggers": {
+    "call_ambulance": ["call ambulance", "call 108", "need ambulance", "ambulance please"],
+    "repeat_step": ["repeat", "say again", "repeat step"],
+    "next_step": ["next step", "next", "done", "continue"],
+    "previous_step": ["go back", "previous", "back"],
+    "stop_voice": ["stop", "mute", "quiet", "silence"]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "version": "2.0.0",
+  "last_updated": "2024-05-20",
+  "emergency_cases": [
+    {
+      "id": "bleeding_001",
+      "type": "bleeding",
+      "subtype": "heavy_bleeding",
+      "severity": "critical",
+      "keywords": ["bleeding", "blood", "cut", "wound", "stab", "gash", "injury", "hemorrhage", "bleed"],
+      "localized_keywords": {
+        "en": ["bleeding", "blood", "cut", "wound", "stab", "gash", "injury", "hemorrhage", "bleed"],
+        "ta": ["ரத்தம்", "காயம்", "வெட்டு", "இரத்தப்போக்கு"],
+        "hi": ["खून", "रक्त", "घाव", "चोट", "कट"]
+      },
+      "names": {
+        "en": "Severe Bleeding",
+        "ta": "கடுமையான இரத்தப்போக்கு",
+        "hi": "गंभीर रक्तस्राव"
+      },
+      "call_ambulance": true,
+      "estimated_time_minutes": 3,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Apply Firm Pressure", "ta": "உறுதியான அழுத்தம் கொடுங்கள்", "hi": "मजबूत दबाव लगाएं"},
+          "instructions": {
+            "en": "Use a clean cloth, bandage, or your hand to apply firm, direct pressure to the wound. Do NOT lift to check — keep pressing continuously.",
+            "ta": "சுத்தமான துணி அல்லது கையால் காயத்தில் உறுதியான அழுத்தம் கொடுங்கள். பார்க்க தூக்காதீர்கள் — தொடர்ந்து அழுத்திக் கொண்டே இருங்கள்.",
+            "hi": "एक साफ कपड़े या अपने हाथ से घाव पर मजबूत दबाव लगाएं। जांचने के लिए न उठाएं — लगातार दबाते रहें।"
+          },
+          "duration_seconds": 300,
+          "icon": "🩸",
+          "critical": true,
+          "dos": {
+            "en": ["Press hard continuously", "Use clean material", "Add cloth if blood soaks through"],
+            "ta": ["தொடர்ந்து அழுத்துங்கள்", "சுத்தமான பொருள் பயன்படுத்துங்கள்", "ரத்தம் தோய்ந்தால் மேலும் துணி சேர்க்கவும்"],
+            "hi": ["लगातार जोर से दबाएं", "साफ कपड़ा इस्तेमाल करें", "खून सोख जाए तो और कपड़ा लगाएं"]
+          },
+          "donts": {
+            "en": ["Don't remove the cloth", "Don't use tourniquet unless trained", "Don't leave alone"],
+            "ta": ["துணியை எடுக்காதீர்கள்", "பயிற்சியின்றி டூர்னிகேட் பயன்படுத்தாதீர்கள்", "தனியாக விடாதீர்கள்"],
+            "hi": ["कपड़ा न हटाएं", "बिना प्रशिक्षण टूर्निकेट न लगाएं", "अकेला न छोड़ें"]
+          }
+        },
+        {
+          "step": 2,
+          "titles": {"en": "Elevate the Wound", "ta": "காயத்தை உயர்த்துங்கள்", "hi": "घाव को ऊपर उठाएं"},
+          "instructions": {
+            "en": "Raise the injured limb above the level of the heart if possible. This slows blood flow to the wound.",
+            "ta": "முடிந்தால் காயமடைந்த உறுப்பை இதயத்தின் மட்டத்திற்கு மேல் உயர்த்துங்கள்.",
+            "hi": "यदि संभव हो तो घायल अंग को हृदय के स्तर से ऊपर उठाएं।"
+          },
+          "duration_seconds": 0,
+          "icon": "⬆️",
+          "critical": false,
+          "dos": {
+            "en": ["Keep limb raised", "Support it comfortably"],
+            "ta": ["உறுப்பை உயர்த்திய நிலையில் வைக்கவும்", "ஆராமமாக தாங்கவும்"],
+            "hi": ["अंग को ऊंचा रखें", "आराम से सहारा दें"]
+          },
+          "donts": {
+            "en": ["Don't elevate if fracture suspected"],
+            "ta": ["முறிவு சந்தேகமிருந்தால் உயர்த்தாதீர்கள்"],
+            "hi": ["फ्रैक्चर की आशंका हो तो न उठाएं"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cardiac_001",
+      "type": "cardiac",
+      "subtype": "cardiac_arrest",
+      "severity": "critical",
+      "keywords": ["not breathing", "no pulse", "cardiac", "heart attack", "unconscious", "unresponsive", "collapsed", "no heartbeat", "stopped breathing"],
+      "localized_keywords": {
+        "en": ["not breathing", "no pulse", "cardiac", "heart attack", "unconscious", "unresponsive", "collapsed", "no heartbeat", "stopped breathing"],
+        "ta": ["மூச்சு இல்லை", "துடிப்பு இல்லை", "மயக்கம்", "இதய அடைப்பு"],
+        "hi": ["सांस नहीं", "नाड़ी नहीं", "बेहोश", "दिल का दौरा"]
+      },
+      "names": {
+        "en": "Cardiac Arrest",
+        "ta": "இதயத் துடிப்பு நிறுத்தம்",
+        "hi": "कार्डियक अरेस्ट"
+      },
+      "call_ambulance": true,
+      "estimated_time_minutes": 2,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Check Responsiveness", "ta": "உணர்வை சோதியுங்கள்", "hi": "प्रतिक्रिया जांचें"},
+          "instructions": {
+            "en": "Tap shoulders firmly and shout 'Are you OK?' Check for breathing — look for chest rise for 10 seconds.",
+            "ta": "தோள்களை தட்டி 'நீங்கள் சரியாக இருக்கிறீர்களா?' என்று கூப்பிடுங்கள். 10 வினாடி மூச்சு இருக்கிறதா பாருங்கள்.",
+            "hi": "'क्या आप ठीक हैं?' जोर से पूछें। 10 सेकंड तक सांस के लिए देखें।"
+          },
+          "duration_seconds": 10,
+          "icon": "🤲",
+          "critical": true,
+          "dos": {
+            "en": ["Tap both shoulders", "Shout clearly"],
+            "ta": ["இரு தோள்களையும் தட்டவும்"],
+            "hi": ["दोनों कंधे थपथपाएं"]
+          },
+          "donts": {
+            "en": ["Don't shake violently"],
+            "ta": ["வன்முறையாக குலுக்காதீர்கள்"],
+            "hi": ["जोर से न हिलाएं"]
+          }
+        },
+        {
+          "step": 2,
+          "titles": {"en": "Call 108 NOW", "ta": "இப்போதே 108 அழைக்கவும்", "hi": "अभी 108 पर कॉल करें"},
+          "instructions": {
+            "en": "Immediately call 108. Say: unconscious adult, not breathing, and your location.",
+            "ta": "உடனடியாக 108 அழைக்கவும். சொல்லுங்கள்: நனவின்மை, மூச்சில்லை, இடம்.",
+            "hi": "तुरंत 108 पर कॉल करें। कहें: बेहोश, सांस नहीं, और अपना स्थान।"
+          },
+          "duration_seconds": 0,
+          "icon": "📞",
+          "critical": true,
+          "dos": {
+            "en": ["Call immediately", "Put on speaker"],
+            "ta": ["உடனே அழைக்கவும்"],
+            "hi": ["तुरंत कॉल करें"]
+          },
+          "donts": {
+            "en": ["Don't delay CPR to find phone"],
+            "ta": ["தொலைபேசி தேட CPR தாமதிக்காதீர்கள்"],
+            "hi": ["फोन ढूंढने में CPR में देरी न करें"]
+          }
+        },
+        {
+          "step": 3,
+          "titles": {"en": "Start Chest Compressions", "ta": "மார்பு அழுத்தம் தொடங்குங்கள்", "hi": "छाती दबाना शुरू करें"},
+          "instructions": {
+            "en": "Place heel of hand on CENTER of chest. Push DOWN hard and fast — 100-120 times per minute.",
+            "ta": "மார்பின் மையத்தில் உள்ளங்கையை வையுங்கள். வேகமாக ஆழமாக அழுத்துங்கள் — நிமிடத்திற்கு 100-120 முறை.",
+            "hi": "हाथ की एड़ी को छाती के बीच में रखें। तेज और गहरा दबाएं — मिनट में 100-120 बार।"
+          },
+          "duration_seconds": 120,
+          "icon": "💓",
+          "critical": true,
+          "dos": {
+            "en": ["Push hard and fast", "Let chest rise fully"],
+            "ta": ["வேகமாக அழுத்துங்கள்"],
+            "hi": ["जोर से और तेज दबाएं"]
+          },
+          "donts": {
+            "en": ["Don't stop until help arrives"],
+            "ta": ["நிறுத்தாதீர்கள்"],
+            "hi": ["मदद आने तक न रोकें"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "choking_001",
+      "type": "choking",
+      "subtype": "severe_choking",
+      "severity": "critical",
+      "keywords": ["choking", "choke", "can't breathe", "food stuck", "throat", "turning blue"],
+      "localized_keywords": {
+        "en": ["choking", "choke", "can't breathe"],
+        "ta": ["தொண்டையில் சிக்கி", "மூச்சு திணறல்"],
+        "hi": ["गला अटका", "दम घुटना"]
+      },
+      "names": {
+        "en": "Choking",
+        "ta": "தொண்டை அடைப்பு",
+        "hi": "दम घुटना"
+      },
+      "call_ambulance": true,
+      "estimated_time_minutes": 2,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "5 Back Blows", "ta": "5 முதுகு அடிகள்", "hi": "5 पीठ पर थप्पड़"},
+          "instructions": {
+            "en": "Lean person forward. Give 5 firm blows between shoulder blades with heel of your hand.",
+            "ta": "நபரை முன்னால் குனியச் செய்யுங்கள். தோள் எலும்புகளுக்கு இடையே 5 உறுதியான அடிகள் கொடுங்கள்.",
+            "hi": "व्यक्ति को आगे झुकाएं। कंधे के ब्लेड के बीच हथेली की एड़ी से 5 मजबूत थप्पड़ मारें।"
+          },
+          "duration_seconds": 0,
+          "icon": "👊",
+          "critical": true,
+          "dos": {"en": ["Lean forward"], "ta": ["முன்னால் குனியவைக்கவும்"], "hi": ["आगे झुकाएं"]},
+          "donts": {"en": ["Don't slap"], "ta": ["தட்டாதீர்கள்"], "hi": ["थप्पड़ न मारें"]}
+        },
+        {
+          "step": 2,
+          "titles": {"en": "5 Abdominal Thrusts", "ta": "5 வயிறு அழுத்தங்கள்", "hi": "5 पेट पर दबाव"},
+          "instructions": {
+            "en": "Stand behind. Make fist just above navel. Give 5 sharp inward-upward thrusts.",
+            "ta": "பின்னால் நிற்கவும். தொப்புளுக்கு மேலே மடக்கிய கையால் 5 கூர்மையான அழுத்தங்கள் கொடுக்கவும்.",
+            "hi": "पीछे खड़े हों। नाभि के ऊपर मुट्ठी बनाएं। 5 तेज अंदर-ऊपर की ओर धक्के दें।"
+          },
+          "duration_seconds": 0,
+          "icon": "🫁",
+          "critical": true,
+          "dos": {"en": ["Fist above navel"], "ta": ["தொப்புளுக்கு மேல் கை"], "hi": ["नाभि के ऊपर मुट्ठी"]},
+          "donts": {"en": ["Don't press on ribs"], "ta": ["விலா எலும்புகளில் அழுத்தாதீர்கள்"], "hi": ["पसलियों पर दबाव न डालें"]}
+        }
+      ]
+    },
+    {
+      "id": "stroke_001",
+      "type": "stroke",
+      "subtype": "stroke_suspected",
+      "severity": "critical",
+      "keywords": ["stroke", "face drooping", "arm weak", "speech slurred", "fast"],
+      "localized_keywords": {
+        "en": ["stroke", "face drooping"],
+        "ta": ["பக்கவாதம்", "முகம் சாய்ந்து"],
+        "hi": ["लकवा", "स्ट्रोक"]
+      },
+      "names": {
+        "en": "Stroke",
+        "ta": "பக்கவாதம்",
+        "hi": "स्ट्रोक"
+      },
+      "call_ambulance": true,
+      "estimated_time_minutes": 1,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "FAST Test", "ta": "FAST சோதனை", "hi": "FAST परीक्षण"},
+          "instructions": {
+            "en": "Face: Ask to smile. Arms: Raise both. Speech: Slurred? Time: Call 108 NOW.",
+            "ta": "முகம்: சிரிக்க சொல்லுங்கள். கை: உயர்த்த சொல்லுங்கள். பேச்சு: தடுமாற்றம்? நேரம்: 108 அழைக்கவும்.",
+            "hi": "चेहरा: मुस्कुराने को कहें। हाथ: उठाएं। बोली: लड़खड़ाहट? समय: अभी 108 पर कॉल करें।"
+          },
+          "duration_seconds": 0,
+          "icon": "⚡",
+          "critical": true,
+          "dos": {"en": ["Note time symptoms started"], "ta": ["தொடங்கிய நேரத்தை குறிக்கவும்"], "hi": ["लक्षण शुरू होने का समय नोट करें"]},
+          "donts": {"en": ["Don't wait"], "ta": ["காத்திருக்காதீர்கள்"], "hi": ["इंतजार न करें"]}
+        }
+      ]
+    },
+    {
+      "id": "burn_001",
+      "type": "burn",
+      "subtype": "heat_burn",
+      "severity": "moderate",
+      "keywords": ["burn", "fire", "hot", "scald", "blisters"],
+      "localized_keywords": {
+        "en": ["burn", "fire"],
+        "ta": ["தீக்காயம்", "சுட்டது"],
+        "hi": ["जलना", "आग"]
+      },
+      "names": {
+        "en": "Burn Injury",
+        "ta": "தீக்காயம்",
+        "hi": "जलने की चोट"
+      },
+      "call_ambulance": false,
+      "estimated_time_minutes": 20,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Cool with Water", "ta": "தண்ணீரில் குளிர்விக்கவும்", "hi": "पानी से ठंडा करें"},
+          "instructions": {
+            "en": "Run cool (not cold) water over the burn for at least 20 minutes.",
+            "ta": "குளிர்ந்த ஓடும் தண்ணீரில் 20 நிமிடம் காயத்தை குளிர்விக்கவும்.",
+            "hi": "कम से कम 20 मिनट तक जले हुए स्थान पर ठंडा पानी डालें।"
+          },
+          "duration_seconds": 1200,
+          "icon": "💧",
+          "critical": true,
+          "dos": {"en": ["20 minutes cooling"], "ta": ["20 நிமிடம்"], "hi": ["20 मिनट तक"]},
+          "donts": {"en": ["No ice", "No butter", "No toothpaste"], "ta": ["ஐஸ் வேண்டாம்", "வெண்ணெய்/பேஸ்ட் வேண்டாம்"], "hi": ["बर्फ नहीं", "मक्खन/टूथपेस्ट नहीं"]}
+        }
+      ]
+    },
+    {
+      "id": "fracture_001",
+      "type": "fracture",
+      "subtype": "broken_bone",
+      "severity": "moderate",
+      "keywords": ["fracture", "broken bone", "snapped", "can't move"],
+      "localized_keywords": {
+        "en": ["fracture", "broken"],
+        "ta": ["எலும்பு முறிவு"],
+        "hi": ["हड्डी टूटी"]
+      },
+      "names": {
+        "en": "Bone Fracture",
+        "ta": "எலும்பு முறிவு",
+        "hi": "हड्डी का फ्रैक्चर"
+      },
+      "call_ambulance": false,
+      "estimated_time_minutes": 5,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Keep Still", "ta": "அசையாமல் இருங்கள்", "hi": "स्थिर रहें"},
+          "instructions": {
+            "en": "Do not move the injured limb. Support it in the position you found it.",
+            "ta": "காயமடைந்த உறுப்பை அசைக்காதீர்கள். கண்ட நிலையிலேயே தாங்கவும்.",
+            "hi": "घायल अंग को न हिलाएं। इसे उसी स्थिति में सहारा दें जिसमें यह मिला है।"
+          },
+          "duration_seconds": 0,
+          "icon": "🛑",
+          "critical": true,
+          "dos": {"en": ["Support limb"], "ta": ["தாங்கவும்"], "hi": ["सहारा दें"]},
+          "donts": {"en": ["Don't straighten"], "ta": ["நேராக்காதீர்கள்"], "hi": ["सीधा न करें"]}
+        }
+      ]
+    },
+    {
+      "id": "seizure_001",
+      "type": "seizure",
+      "subtype": "fitting",
+      "severity": "moderate",
+      "keywords": ["seizure", "epilepsy", "shaking", "convulsion"],
+      "localized_keywords": {
+        "en": ["seizure", "shaking"],
+        "ta": ["வலிப்பு"],
+        "hi": ["दौरा"]
+      },
+      "names": {
+        "en": "Seizure",
+        "ta": "வலிப்பு",
+        "hi": "दौरा"
+      },
+      "call_ambulance": false,
+      "estimated_time_minutes": 5,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Protect Head", "ta": "தலையை பாதுகாக்கவும்", "hi": "सिर को बचाएं"},
+          "instructions": {
+            "en": "Clear sharp objects. Cushion the head. Do NOT hold them down.",
+            "ta": "கூர்மையான பொருட்களை அகற்றுங்கள். தலைக்கு அடியில் மென்மையானது எதாவது வையுங்கள்.",
+            "hi": "तेज चीजें हटाएं। सिर को सहारा दें। उन्हें पकड़ें नहीं।"
+          },
+          "duration_seconds": 0,
+          "icon": "🛡️",
+          "critical": true,
+          "dos": {"en": ["Note start time"], "ta": ["நேரத்தை கவனிக்கவும்"], "hi": ["शुरुआत का समय नोट करें"]},
+          "donts": {"en": ["No objects in mouth"], "ta": ["வாயில் எதையும் வைக்காதீர்கள்"], "hi": ["मुंह में कुछ न डालें"]}
+        }
+      ]
+    },
+    {
+      "id": "drowning_001",
+      "type": "drowning",
+      "subtype": "near_drowning",
+      "severity": "critical",
+      "keywords": ["drowning", "water", "submerged", "pulled from water"],
+      "localized_keywords": {
+        "en": ["drowning", "water"],
+        "ta": ["நீரில் மூழ்கி"],
+        "hi": ["डूबना", "पानी"]
+      },
+      "names": {
+        "en": "Drowning",
+        "ta": "நீரில் மூழ்குதல்",
+        "hi": "डूबना"
+      },
+      "call_ambulance": true,
+      "estimated_time_minutes": 5,
+      "steps": [
+        {
+          "step": 1,
+          "titles": {"en": "Check Breathing", "ta": "மூச்சு சோதிக்கவும்", "hi": "सांस जांचें"},
+          "instructions": {
+            "en": "If not breathing, start CPR immediately. Give 5 rescue breaths first.",
+            "ta": "மூச்சு இல்லாவிட்டால் உடனே CPR தொடங்குங்கள். முதலில் 5 முறை செயற்கை மூச்சு கொடுங்கள்.",
+            "hi": "सांस न हो तो तुरंत CPR शुरू करें। पहले 5 बार बचाव श्वास दें।"
+          },
+          "duration_seconds": 0,
+          "icon": "💓",
+          "critical": true,
+          "dos": {"en": ["5 rescue breaths"], "ta": ["5 முறை மூச்சு"], "hi": ["5 बचाव श्वास"]},
+          "donts": {"en": ["Don't wait"], "ta": ["தாமதிக்காதீர்கள்"], "hi": ["देरी न करें"]}
+        }
+      ]
+    }
+  ]
+}

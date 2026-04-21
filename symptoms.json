@@ -1,0 +1,80 @@
+{
+  "symptom_classifier": {
+    "version": "1.0.0",
+    "threshold_confidence": 0.65,
+    "symptoms": [
+      {
+        "id": "s001",
+        "name": "heavy_bleeding",
+        "keywords": ["bleeding", "blood", "gushing", "wound", "cut", "stab", "gash", "red liquid"],
+        "visual_indicators": ["red_liquid", "dark_stain", "wound_visible"],
+        "maps_to": "bleeding_001",
+        "severity_score": 9
+      },
+      {
+        "id": "s002",
+        "name": "unconscious",
+        "keywords": ["unconscious", "unresponsive", "not waking", "collapsed", "passed out", "fainted"],
+        "visual_indicators": ["person_lying_flat", "eyes_closed", "no_movement"],
+        "maps_to": "cpr_001",
+        "severity_score": 10
+      },
+      {
+        "id": "s003",
+        "name": "not_breathing",
+        "keywords": ["not breathing", "stopped breathing", "no breath", "gasping", "airway blocked"],
+        "visual_indicators": ["no_chest_rise", "blue_lips"],
+        "maps_to": "cpr_001",
+        "severity_score": 10
+      },
+      {
+        "id": "s004",
+        "name": "choking",
+        "keywords": ["choking", "can't breathe", "food stuck", "throat blocked", "turning blue", "no sound"],
+        "visual_indicators": ["hands_on_throat", "blue_face"],
+        "maps_to": "choking_001",
+        "severity_score": 10
+      },
+      {
+        "id": "s005",
+        "name": "burn",
+        "keywords": ["burn", "burned", "fire", "hot water", "scald", "blisters", "skin burned"],
+        "visual_indicators": ["red_skin", "blisters", "charred_area"],
+        "maps_to": "burn_001",
+        "severity_score": 6
+      },
+      {
+        "id": "s006",
+        "name": "fracture",
+        "keywords": ["broken bone", "fracture", "snapped", "can't move", "deformed limb", "bone out"],
+        "visual_indicators": ["swelling", "deformity", "bruising"],
+        "maps_to": "fracture_001",
+        "severity_score": 7
+      },
+      {
+        "id": "s007",
+        "name": "seizure",
+        "keywords": ["seizure", "convulsion", "shaking", "fitting", "jerking", "epilepsy"],
+        "visual_indicators": ["convulsive_motion", "uncontrolled_movement"],
+        "maps_to": "seizure_001",
+        "severity_score": 8
+      },
+      {
+        "id": "s008",
+        "name": "stroke",
+        "keywords": ["stroke", "face drooping", "arm weak", "speech slurred", "sudden headache", "FAST"],
+        "visual_indicators": ["facial_asymmetry"],
+        "maps_to": "stroke_001",
+        "severity_score": 10
+      },
+      {
+        "id": "s009",
+        "name": "drowning",
+        "keywords": ["drowning", "water", "pulled from water", "submerged"],
+        "visual_indicators": ["wet_clothing", "blue_lips"],
+        "maps_to": "drowning_001",
+        "severity_score": 10
+      }
+    ]
+  }
+}
